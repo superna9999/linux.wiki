@@ -15,6 +15,13 @@ Upstream target:
  * arm-soc-dt : Present since 4.7
  * reset : Present since 4.7
 
+## Phase 2
+
+Once Phase 1 is upstream, I'll submit the following:
+ * usb
+ * ethernet
+ * sata (single port)
+
 # Amlogic GXBB
 
 Targets Meson GXBB 64bit platform and if possible Mesob8b 32bit platform.
@@ -30,6 +37,10 @@ Upstream target:
  * scpi : Need upstream driver refactoring
  * mbox : Waiting for SCPI refactoring
 
+## Phase 2
+
+TBD
+
 # mangOH Green + WP8548 + MDM9615
 
 ## Phase 1
@@ -42,3 +53,11 @@ Upstream target:
  * arm-soc : Submitted for 4.8
  * arm-soc-dt : Submitted for 4.8
  * wp + mangoh dt : Submitted for 4.8
+
+## Phase 2
+
+This would include further support of the MDM9615 with:
+ * cpufreq
+ * cpuidle
+ * runtime pm
+ * audio
