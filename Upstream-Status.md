@@ -32,7 +32,7 @@ Upstream target:
  * hw random : Merged for 4.8
  * reset : Merged for 4.8
  * pwm : Submitted for 4.8
- * watchdog : Submitted for 4.8
+ * watchdog : Merged for 4.8
  * AO clock : Needs HW clarification, depends on GXBB clock driver
  * scpi : Need upstream driver refactoring
  * mbox : Waiting for SCPI refactoring
