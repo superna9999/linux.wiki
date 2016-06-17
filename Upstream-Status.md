@@ -10,7 +10,7 @@ Targets only the OX810SE SoC.
 Upstream target:
  * pinctrl : Merged for 4.8
  * clock : Present since 4.7
- * clocksource : Merge for 4.8
+ * clocksource : Merged for 4.8
  * arm-soc : Present since 4.7
  * arm-soc-dt : Present since 4.7
  * reset : Present since 4.7
@@ -34,7 +34,7 @@ Upstream target:
  * hw random : Merged for 4.8
  * reset : Merged for 4.8
  * pwm : Submitted for 4.8
- * watchdog : Merged for 4.8
+ * watchdog : Submitted for 4.8
  * AO clock : Needs HW clarification, depends on GXBB clock driver
  * scpi : Need upstream driver refactoring
  * mbox : Waiting for SCPI refactoring
