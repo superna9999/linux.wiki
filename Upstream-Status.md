@@ -15,6 +15,8 @@ Upstream target:
  * arm-soc-dt : Present since 4.7
  * reset : Present since 4.7
 
+Phase 1 is expected to be complete for 4.8.
+
 ## Phase 2
 
 Once Phase 1 is upstream, I'll submit the following:
