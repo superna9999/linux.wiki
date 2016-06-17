@@ -1,6 +1,3 @@
-Current Upstream Status
------------------------
-
 # Oxford Semiconductor OXNAS Platform
 
 ## Phase 1
