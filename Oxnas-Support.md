@@ -16,7 +16,7 @@ The various source code used to build upstream support it:
 
 Running upstream Linux on My Book Work Edition:
  - Connect the TTY Serial port using am USB2Serial TTL adapter to these ports : http://mybookworld.wikidot.com/whitelight-serial
- - Build Linux while selecting the OX812SE in the Multi-Mach ARMv5 options
+ - Build Linux while selecting the OX810SE in the Multi-Mach ARMv5 options
  - Generate an Image by catting the Device Tree and the zImage:
 ```
 $ cat arch/arm/boot/zImage arch/arm/boot/dts/wd-mbwe.dtb > arch/arm/boot/zImage.dtb
