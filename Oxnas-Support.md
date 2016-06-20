@@ -1,12 +1,18 @@
 The Oxford Semiconductor OXNAS SoC family is in process of getting Linux mainline support.
 
+## Devices
+
 The known devices using OXNAS are:
  - Western Digital My Book World Edition with an OX810SE (single and dual disks) (Look at http://mybookworld.wikidot.com/hardware-2 or http://mockmoon-cybernetics.ch/computer/wdh1nc10000/)
  - OX820SE Products supported by OpenWrt https://wiki.openwrt.org/doc/hardware/soc/soc.oxnas
 
+## Code
+
 The various source code used to build upstream support it:
  - for OX810SE from the Western Digital GPL tarball (https://support.wdc.com/product.aspx?ID=118&lang=fr and https://github.com/superna9999/linux/tree/v2.6.24.4-WD-MyBookWorld-v1.02.14-GPL)
  - From PLX Tech OXNAS SDK https://github.com/kref/linux-oxnas/tree/reference/sdk
+
+## Running
 
 Running upstream Linux on My Book Work Edition:
  - Connect the TTY Serial port using am USB2Serial TTL adapter to these ports : http://mybookworld.wikidot.com/whitelight-serial
@@ -24,3 +30,11 @@ $ mkimage -A arm -O linux -T kernel -C none -a 0x48500000 -e 0x48500000 -n 'Linu
 # bootm 0x48400000
 ```
  - Enjoy !
+
+## Community
+
+A freenode channel exists at #linux-oxnas
+
+For now the developement mailing list is : linux-arm-kernel@lists.infradead.org
+
+The OXNAS Maintainer to CC is : narmstrong(at)baylibre.com
