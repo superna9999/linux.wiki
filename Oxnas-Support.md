@@ -5,7 +5,7 @@ The known devices using OXNAS are:
  - OX820SE Products supported by OpenWrt https://wiki.openwrt.org/doc/hardware/soc/soc.oxnas
 
 The various source code used to build upstream support it:
- - for OX810SE from the Western Digital GPL tarball (https://support.wdc.com/product.aspx?ID=118&lang=fr)
+ - for OX810SE from the Western Digital GPL tarball (https://support.wdc.com/product.aspx?ID=118&lang=fr and https://github.com/superna9999/linux/tree/v2.6.24.4-WD-MyBookWorld-v1.02.14-GPL)
  - From PLX Tech OXNAS SDK https://github.com/kref/linux-oxnas/tree/reference/sdk
 
 Running upstream Linux on My Book Work Edition:
