@@ -1,5 +1,8 @@
 # Oxford Semiconductor OXNAS Platform
 
+OX820/PLX820 Based devices are needed for upstreaming/testing, please contact narmstrong(at)baylibre.com
+If somehow it is possible to get Documentation on registers, I'll be happy to sign any NDA in order ro improve upstream support.
+
 ## Phase 1
 
 Targets only the OX810SE SoC.
