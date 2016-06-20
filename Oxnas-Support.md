@@ -35,7 +35,7 @@ $ mkimage -A arm -O linux -T kernel -C none -a 0x48500000 -e 0x48500000 -n 'Linu
 
 ## Community
 
-A freenode channel exists at #linux-oxnas
+A freenode channel exists at #linux-oxnas (http://webchat.freenode.net?channels=%23linux-amlogic)
 
 For now the developement mailing list is : linux-arm-kernel@lists.infradead.org
 
