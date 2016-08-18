@@ -36,7 +36,7 @@ Upstream target:
  * pwm : Submitted for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Submitted for 4.9
- * scpi : Need upstream driver refactoring
+ * scpi : Submitted for 4.9
  * mbox : Submitted for 4.9
 
 ## Phase 2
