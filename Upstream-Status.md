@@ -35,7 +35,7 @@ Upstream target:
  * reset : Merged for 4.8, merged in linux 4.8-rc1 tree
  * pwm : Submitted for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
- * AO clock : Submitted for 4.9
+ * AO clock : Merged for 4.9
  * scpi : Submitted for 4.9
  * mbox : Submitted for 4.9
 
@@ -53,8 +53,8 @@ Upstream target:
  * pmic : Submitted for 4.9
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
  * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
- * arm-soc-dt : Submitted for 4.8, will be resubmitted for 4.9
- * wp + mangoh dt : Submitted for 4.8, will be resubmitted for 4.9
+ * arm-soc-dt : Submitted for 4.9, needs v2
+ * wp + mangoh dt : Submitted for 4.9, needs v2
 
 ## Phase 2
 
