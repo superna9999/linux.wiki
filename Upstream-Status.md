@@ -20,6 +20,7 @@ Phase 1 is expected to be complete for 4.8.
 ## Phase 2
 
 Once Phase 1 is upstream, I'll submit the following:
+ * Initial 0X820 support
  * usb
  * ethernet
  * sata (single port)
@@ -53,8 +54,8 @@ Upstream target:
  * pmic : Submitted for 4.9
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
  * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
- * arm-soc-dt : Submitted for 4.9, needs v2
- * wp + mangoh dt : Submitted for 4.9, needs v2
+ * arm-soc-dt : Submitted for 4.9, needs v3
+ * wp + mangoh dt : Submitted for 4.9, v2 waits review
 
 ## Phase 2
 
