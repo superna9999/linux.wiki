@@ -34,11 +34,14 @@ Targets Meson GXBB 64bit platform and if possible Mesob8b 32bit platform.
 Upstream target:
  * hw random : Merged for 4.8, merged in linux 4.8-rc1 tree
  * reset : Merged for 4.8, merged in linux 4.8-rc1 tree
- * pwm : Submitted for 4.9
+ * pwm : Submitted v3 for 4.9
+ * pwm-pinctrl : Merged for 4.9
+ * pwm-clocks : Submitted for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Merged for 4.9
- * scpi : Submitted for 4.9
- * mbox : Submitted for 4.9
+ * scpi : Submitted v2 for 4.9, needs v3
+ * mbox : Submitted v2 for 4.9
+ * gxl support : Submitted v1 for 4.9
 
 ## Phase 2
 
@@ -51,11 +54,11 @@ TBD
 Upstream target:
  * pinctrl : Merged for 4.8, merged in linux 4.8-rc1 tree
  * clk : Merged for 4.9, will be merged into linux 4.9-rc1 in next merge window
- * pmic : Submitted for 4.9
+ * pmic : Merged for 4.9
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
  * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
- * arm-soc-dt : Submitted for 4.9, needs v3
- * wp + mangoh dt : Submitted for 4.9, v2 waits review
+ * arm-soc-dt : Submitted v4 for 4.9
+ * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged
 
 ## Phase 2
 
