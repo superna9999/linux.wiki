@@ -34,9 +34,9 @@ Targets Meson GXBB 64bit platform and if possible Mesob8b 32bit platform.
 Upstream target:
  * hw random : Merged for 4.8, merged in linux 4.8-rc1 tree
  * reset : Merged for 4.8, merged in linux 4.8-rc1 tree
- * pwm : Submitted v3 for 4.9
+ * pwm : Merged for 4.9
  * pwm-pinctrl : Merged for 4.9
- * pwm-clocks : Submitted for 4.9
+ * pwm-clocks : Merged for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Merged for 4.9
  * scpi : Submitted v2 for 4.9, needs v3
