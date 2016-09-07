@@ -39,7 +39,7 @@ Upstream target:
  * pwm-clocks : Merged for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Merged for 4.9
- * scpi : Submitted v2 for 4.9, needs v3
+ * scpi : Submitted v3 for 4.9
  * mbox : Merged for 4.9
  * gxl support : Submitted v1 for 4.9
 
