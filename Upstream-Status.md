@@ -19,8 +19,15 @@ Phase 1 is expected to be complete for 4.8.
 
 ## Phase 2
 
-Once Phase 1 is upstream, I'll submit the following:
  * Initial 0X820 support
+  * clocksource : Merged for 4.9
+  * irq : Submitted for 4.10
+  * pinctrl : scheduled for submitting for 4.10 
+  * clk : scheduled for submitting for 4.10
+  * smp : scheduled for submitting for 4.10
+  * dts : scheduled for submitting for 4.10
+
+## Scheduled
  * usb
  * ethernet
  * sata (single port)
@@ -39,9 +46,11 @@ Upstream target:
  * pwm-clocks : Merged for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Merged for 4.9
- * scpi : Submitted v3 for 4.9
+ * scpi : Submitted v3 for 4.9, rescheduled for 4.10
  * mbox : Merged for 4.9
- * gxl support : Submitted v1 for 4.9
+ * gxl support : Submitted v1 for 4.9, rescheduled for 4.10
+ * i2c : Merged for 4.9
+ * spifc : Merged for 4.9
 
 ## Phase 2
 
