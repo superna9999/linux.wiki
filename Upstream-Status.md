@@ -22,8 +22,9 @@ Phase 1 is expected to be complete for 4.8.
  * Initial 0X820 support
   * clocksource : Merged for 4.9
   * irq : Submitted for 4.10
-  * pinctrl : scheduled for submitting for 4.10 
-  * clk : scheduled for submitting for 4.10
+  * pinctrl : submitted for 4.10 
+  * clk : submitted for 4.10
+  * reset : submitted for 4.10
   * smp : scheduled for submitting for 4.10
   * dts : scheduled for submitting for 4.10
 
