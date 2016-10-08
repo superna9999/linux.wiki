@@ -37,6 +37,8 @@ $ mkimage -A arm -O linux -T kernel -C none -a 0x48500000 -e 0x48500000 -n 'Linu
 
 A freenode channel exists at #linux-oxnas (http://webchat.freenode.net?channels=%23linux-oxnas)
 
-For now the developement mailing list is : linux-arm-kernel@lists.infradead.org
+The development mailing list is : linux-oxnas@lists.tuxfamily.org
+The list is moderated fir non subscribers.
+To register, please follow instructions at https://listengine.tuxfamily.org/lists.tuxfamily.org/linux-oxnas/
 
 The OXNAS Maintainer to CC is : narmstrong(at)baylibre.com
