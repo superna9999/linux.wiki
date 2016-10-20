@@ -21,12 +21,12 @@ Phase 1 is expected to be complete for 4.8.
 
  * Initial 0X820 support
   * clocksource : Merged for 4.9
-  * irq : Submitted for 4.10
-  * pinctrl : submitted for 4.10 
+  * pinctrl : Merged for 4.10 
   * clk : submitted for 4.10
-  * reset : submitted for 4.10
-  * smp : scheduled for submitting for 4.10
-  * dts : scheduled for submitting for 4.10
+  * reset : Merged for 4.10
+  * smp : RFC submitted for 4.10
+  * dts : RFC submitted for 4.10
+  * nand : Merged for 4.10
 
 ## Scheduled
  * usb
@@ -47,15 +47,19 @@ Upstream target:
  * pwm-clocks : Merged for 4.9
  * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
  * AO clock : Merged for 4.9
- * scpi : Submitted v3 for 4.9, rescheduled for 4.10
+ * scpi : Merged for 4.10
  * mbox : Merged for 4.9
- * gxl support : Submitted v1 for 4.9, rescheduled for 4.10
+ * gxl support : Initial merged for 4.10
  * i2c : Merged for 4.9
  * spifc : Merged for 4.9
 
 ## Phase 2
 
-TBD
+ * gxl support : Planned to be submitted for 4.10
+ * WiFi on P200/A95X : Submitted for 4.10
+ * WiFi on P230 : Planned to be submitted for 4.10
+ * Audio : On-going
+ * DRM : On-going
 
 # mangOH Green + WP8548 + MDM9615
 
