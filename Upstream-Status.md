@@ -24,13 +24,13 @@ Phase 1 is expected to be complete for 4.8.
   * pinctrl : Merged for 4.10 
   * clk : submitted for 4.10
   * reset : Merged for 4.10
-  * smp : RFC submitted for 4.10
-  * dts : RFC submitted for 4.10
+  * smp : submitted for 4.10
+  * dts : submitted for 4.10
   * nand : Merged for 4.10
+  * ethernet : v2 submitted for 4.10, v2 needed
 
 ## Scheduled
  * usb
- * ethernet
  * sata (single port)
 
 # Amlogic GXBB
@@ -57,7 +57,7 @@ Upstream target:
 
  * gxl support : Planned to be submitted for 4.10
  * WiFi on P200/A95X : Submitted for 4.10
- * WiFi on P230 : Planned to be submitted for 4.10
+ * WiFi on P230 : Rfc submitted for 4.10
  * Audio : On-going
  * DRM : On-going
 
