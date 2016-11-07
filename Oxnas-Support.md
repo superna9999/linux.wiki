@@ -40,5 +40,6 @@ A freenode channel exists at #linux-oxnas (http://webchat.freenode.net?channels=
 The development mailing list is : linux-oxnas@lists.tuxfamily.org
 The list is moderated fir non subscribers.
 To register, please follow instructions at https://listengine.tuxfamily.org/lists.tuxfamily.org/linux-oxnas/
+Patchwork page for linux-oxnas project : https://patchwork.kernel.org/project/linux-oxnas/list/
 
 The OXNAS Maintainer to CC is : narmstrong(at)baylibre.com
