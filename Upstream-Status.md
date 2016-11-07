@@ -22,12 +22,12 @@ Phase 1 is expected to be complete for 4.8.
  * Initial 0X820 support
   * clocksource : Merged for 4.9
   * pinctrl : Merged for 4.10 
-  * clk : submitted for 4.10
+  * clk : Merged for 4.10
   * reset : Merged for 4.10
-  * smp : submitted for 4.10
-  * dts : submitted for 4.10
+  * smp : GIT pull submitted for 4.10
+  * dts : GIT pull submitted for 4.10, clean dt-bindings include postponed for 4.11
   * nand : Merged for 4.10
-  * ethernet : v2 submitted for 4.10, v2 needed
+  * ethernet : Merged for 4.10
 
 ## Scheduled
  * usb
@@ -55,9 +55,10 @@ Upstream target:
 
 ## Phase 2
 
- * gxl support : Planned to be submitted for 4.10
- * WiFi on P200/A95X : Submitted for 4.10
- * WiFi on P230 : Rfc submitted for 4.10
+ * gxl support : Submitted for 4.10
+ * WiFi on P200/A95X : Merged for 4.10
+ * WiFi on P230 : Submitted for 4.10
+ * Internal PHY for GXL : Sumitted for 4.10
  * Audio : On-going
  * DRM : On-going
 
@@ -67,12 +68,12 @@ Upstream target:
 
 Upstream target:
  * pinctrl : Merged for 4.8, merged in linux 4.8-rc1 tree
- * clk : Merged for 4.9, will be merged into linux 4.9-rc1 in next merge window
+ * clk : Merged for 4.9, merged into linux 4.9-rc1 tree
  * pmic : Merged for 4.9
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
  * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
- * arm-soc-dt : Submitted v4 for 4.9
- * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged
+ * arm-soc-dt : Submitted v4 for 4.9, will be merged in 4.10-rc1
+ * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged, will be merged in 4.10-rc1
 
 ## Phase 2
 
