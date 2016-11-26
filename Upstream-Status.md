@@ -1,7 +1,7 @@
 # Oxford Semiconductor OXNAS Platform
 
 OX820/PLX820 Based devices are needed for upstreaming/testing, please contact narmstrong(at)baylibre.com
-If somehow it is possible to get Documentation on registers, I'll be happy to sign any NDA in order ro improve upstream support.
+If somehow it's possible to get Documentation on registers, I'll be happy to sign any NDA in order to improve upstream support.
 
 ## Phase 1
 
@@ -87,9 +87,11 @@ Upstream target:
  * arm-soc-dt : Submitted v4 for 4.9, merged in 4.10
  * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged, merged for 4.10
 
+Phase 1 is expected to be complete for 4.10
+
 ## Phase 2
 
-This would include further support of the MDM9615 with:
+This should include further support of the MDM9615 with:
  * cpufreq
  * cpuidle
  * runtime pm
