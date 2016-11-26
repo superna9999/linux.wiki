@@ -15,7 +15,7 @@ Upstream target:
  * arm-soc-dt : Present since 4.7
  * reset : Present since 4.7
 
-Phase 1 is expected to be complete for 4.8.
+Phase 1 is complete as for 4.8.
 
 ## Phase 2
 
@@ -24,10 +24,12 @@ Phase 1 is expected to be complete for 4.8.
   * pinctrl : Merged for 4.10 
   * clk : Merged for 4.10
   * reset : Merged for 4.10
-  * smp : GIT pull submitted for 4.10
-  * dts : GIT pull submitted for 4.10, clean dt-bindings include postponed for 4.11
+  * smp : GIT pull Merged for 4.10
+  * dts : GIT pull Merged for 4.10, clean dt-bindings include postponed for 4.11
   * nand : Merged for 4.10
   * ethernet : Merged for 4.10
+
+Phase 2 is expected to be complete for 4.10.
 
 ## Scheduled
  * usb
@@ -53,14 +55,22 @@ Upstream target:
  * i2c : Merged for 4.9
  * spifc : Merged for 4.9
 
+Phase 1 is expected to be complete for 4.9
+
 ## Phase 2
 
- * gxl support : Submitted for 4.10
+ * gxl support : Merged for 4.10
+ * gxm support : Merged for 4.10
  * WiFi on P200/A95X : Merged for 4.10
- * WiFi on P230 : Submitted for 4.10
- * Internal PHY for GXL : Sumitted for 4.10
+ * WiFi on P230 : Merged for 4.10
+ * Internal PHY for GXL : Merged for 4.10
+
+Phase 2 is expected to be complete for 4.10
+
+## Phase 3
+
  * Audio : On-going
- * DRM : On-going
+ * DRM : RFC submitted for 4.10
 
 # mangOH Green + WP8548 + MDM9615
 
@@ -72,8 +82,8 @@ Upstream target:
  * pmic : Merged for 4.9
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
  * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
- * arm-soc-dt : Submitted v4 for 4.9, will be merged in 4.10-rc1
- * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged, will be merged in 4.10-rc1
+ * arm-soc-dt : Submitted v4 for 4.9, merged in 4.10
+ * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged, merged for 4.10
 
 ## Phase 2
 
