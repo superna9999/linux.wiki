@@ -35,9 +35,9 @@ Phase 2 is expected to be complete for 4.10.
  * usb
  * sata (single port)
 
-# Amlogic GXBB
+# Amlogic GX (GXBB, GXL, GXM)
 
-Targets Meson GXBB 64bit platform and if possible Mesob8b 32bit platform.
+Targets Meson GXBB/GXL/GXL 64bit platforms and if possible Meson6/Meson8/Meson8b 32bit platform.
 
 ## Phase 1
 
@@ -59,6 +59,7 @@ Phase 1 is expected to be complete for 4.9
 
 ## Phase 2
 
+Upstream target:
  * gxl support : Merged for 4.10
  * gxm support : Merged for 4.10
  * WiFi on P200/A95X : Merged for 4.10
@@ -69,8 +70,9 @@ Phase 2 is expected to be complete for 4.10
 
 ## Phase 3
 
- * Audio : On-going
+Upstream target:
  * DRM : RFC submitted for 4.10
+ * Audio : On-going
 
 # mangOH Green + WP8548 + MDM9615
 
