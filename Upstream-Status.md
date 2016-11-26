@@ -8,9 +8,9 @@ If somehow it's possible to get Documentation on registers, I'll be happy to sig
 Targets only the OX810SE SoC.
 
 Upstream target:
- * pinctrl : Merged for 4.8, merged in linux 4.8-rc1 tree
+ * pinctrl : Present since 4.8
  * clock : Present since 4.7
- * clocksource : Merged for 4.8, merged in linux 4.8-rc1 tree
+ * clocksource : Present since 4.8
  * arm-soc : Present since 4.7
  * arm-soc-dt : Present since 4.7
  * reset : Present since 4.7
@@ -20,7 +20,7 @@ Phase 1 is complete as for 4.8.
 ## Phase 2
 
  * Initial 0X820 support
-  * clocksource : Merged for 4.9
+  * clocksource : Merged for 4.9, merged into linux 4.9-rc1 tree
   * pinctrl : Merged for 4.10 
   * clk : Merged for 4.10
   * reset : Merged for 4.10
@@ -42,18 +42,18 @@ Targets Meson GXBB/GXL/GXL 64bit platforms and if possible Meson6/Meson8/Meson8b
 ## Phase 1
 
 Upstream target:
- * hw random : Merged for 4.8, merged in linux 4.8-rc1 tree
- * reset : Merged for 4.8, merged in linux 4.8-rc1 tree
- * pwm : Merged for 4.9
- * pwm-pinctrl : Merged for 4.9
- * pwm-clocks : Merged for 4.9
- * watchdog : Merged for 4.8, merged in linux 4.8-rc1 tree
- * AO clock : Merged for 4.9
+ * hw random : Present since 4.8
+ * reset : Present since 4.8
+ * pwm : Merged for 4.9, merged into linux 4.9-rc1 tree
+ * pwm-pinctrl : Merged for 4.9, merged into linux 4.9-rc1 tree
+ * pwm-clocks : Merged for 4.9, merged into linux 4.9-rc1 tree
+ * watchdog : Present since 4.8
+ * AO clock : Merged for 4.9, merged into linux 4.9-rc1 tree
  * scpi : Merged for 4.10
- * mbox : Merged for 4.9
+ * mbox : Merged for 4.9, merged into linux 4.9-rc1 tree
  * gxl support : Initial merged for 4.10
- * i2c : Merged for 4.9
- * spifc : Merged for 4.9
+ * i2c : Merged for 4.9, merged into linux 4.9-rc1 tree
+ * spifc : Merged for 4.9, merged into linux 4.9-rc1 tree
 
 Phase 1 is expected to be complete for 4.9
 
@@ -79,11 +79,11 @@ Upstream target:
 ## Phase 1
 
 Upstream target:
- * pinctrl : Merged for 4.8, merged in linux 4.8-rc1 tree
+ * pinctrl : Present since 4.8
  * clk : Merged for 4.9, merged into linux 4.9-rc1 tree
- * pmic : Merged for 4.9
+ * pmic : Merged for 4.9, merged into linux 4.9-rc1 tree
  * usb hsic : Submitted for 4.8, won't be merged, will be replaced by Stephen Boys HSIC rework
- * arm-soc : Merged for 4.8, merged in linux 4.8-rc1 tree
+ * arm-soc : Present since 4.8
  * arm-soc-dt : Submitted v4 for 4.9, merged in 4.10
  * wp + mangoh dt : Submitted v3 for 4.9, vendor prefix merged, merged for 4.10
 
