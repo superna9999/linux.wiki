@@ -71,8 +71,11 @@ Phase 2 is expected to be complete for 4.10
 ## Phase 3
 
 Upstream target:
- * DRM : RFC submitted for 4.10
- * Audio : On-going
+ * DRM : CVBS Merged for 4.10
+ * DRM : HDMI Merged for 4.12
+ * Mali : Mali support merged for 4.11
+ * CEC : CEC support merged for 4.14
+ * SoC Information : Merged for 4.14
 
 # mangOH Green + WP8548 + MDM9615
 
