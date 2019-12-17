@@ -6,6 +6,8 @@ Schematics of the modified HDMI Display Emulator dongle :
 The original emulator I bought at : https://s.click.aliexpress.com/e/bnNfDBb6
 I only changed the A1 pin from GND to VCC
 
+The idea is to heat up the A1 pin and lift it to disconnect it from the PCB, then solder a wire to the the VCC pin.
+
 The amlogic BootROM reads 8bytes at the EEPROM address 0x52, offset 0xf8 (248). If the 8bytes content is `boot@USB` it will force USB boot mode. You should be able force SDCard with `boot@SDC` and eventually `boot@SPI` for SPI.
 To flash the EEPROM, simply connect the dongle to the HDMI port while linux is running, and add a new i2c device on the hdmi i2c port :
 ```
