@@ -39,6 +39,8 @@ Phase 2 is expected to be complete for 4.10.
 
 Targets Meson GXBB/GXL/GXL 64bit platforms and if possible Meson6/Meson8/Meson8b 32bit platform.
 
+Outdated: see http://linux-meson.com
+
 ## Phase 1
 
 Upstream target:
