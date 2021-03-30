@@ -6,9 +6,31 @@ Schematics of the modified HDMI Display Emulator dongle :
 The original emulator I bought at : https://s.click.aliexpress.com/e/bnNfDBb6
 I only changed the A1 pin from GND to VCC.
 
+## The Hack
 The idea is to heat up the A1 pin (pin 2 of the AT24 EEPROM) and lift it to disconnect it from the PCB (using a fine needle as a lever might help here), then solder a wire to the the VCC pin (pin 8 of the AT24 EEPROM).
 
+Note: some emulators uses EEPROMs with not changeable I2C address (A0 to A2 pins aren't used), the you may need to buy some fresh EEPROMs like the ones from Microchip directly and solder a new one, while making sure A1 is connected to VCC while A0 & A2 to GND to have the 0x52 I2C address: https://www.microchip.com/wwwproducts/en/AT24CS02
+
+If you fail or don't have the skills, please drop a mail to superna9999[at]gmail.com
+
+## The Logic
 The amlogic BootROM reads 8bytes at the EEPROM address 0x52, offset 0xf8 (248). If the 8bytes content is `boot@USB` it will force USB boot mode. You should be able force SDCard with `boot@SDC` and eventually `boot@SPI` for SPI.
+
+To test, you can connect the HDMI dongle to your laptop (it may not work behing HDMI to DP adapters or HDMI to Type-C adapters) or directly on an Amlogic board, and use `i2cdetect` over all your i2c busses like :
+```
+ sudo i2cdetect -y -r 2
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+40: 40 -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+50: -- -- 52 -- -- -- -- -- -- -- 5a -- -- -- -- -- 
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+70: -- -- -- -- -- -- -- --          
+```
+If 0x50 appears, the address change did't work, if like here you have 0x52, it'a win !
+
 To flash the EEPROM (the linux kernel needs to have the CONFIG_EEPROM_AT24 enabled for the eeprom node to be available below), simply connect the dongle to the HDMI port while linux is running, and add a new i2c device on the hdmi i2c port:
 ```
 cd /sys/bus/i2c/devices/i2c-0
