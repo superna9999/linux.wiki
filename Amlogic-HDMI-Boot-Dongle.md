@@ -29,7 +29,7 @@ To test, you can connect the HDMI dongle to your laptop (it may not work behing 
 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
 70: -- -- -- -- -- -- -- --          
 ```
-If 0x50 appears, the address change did't work, if like here you have 0x52, it'a win !
+If 0x50 appears, the address change didn't work, if 0x52 appears, it's a win !
 
 To flash the EEPROM (the linux kernel needs to have the CONFIG_EEPROM_AT24 enabled for the eeprom node to be available below), simply connect the dongle to the HDMI port while linux is running, and add a new i2c device on the hdmi i2c port:
 ```
