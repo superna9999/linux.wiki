@@ -5,12 +5,23 @@
 ### Display
 Missing:
  - 10/12-bit HDMI Output
+
+Plumbing is there, only needs clock generation setup
+
  - HDMI 4:2:0 Output
+
+Plumbing is there, only needs mode setup and testing
+
  - Cursor Plane support
+
+More complex, would need refactor so support updating the cursor plane manually when in interlaced mode
+
  - Second Video plane support
  - HDR Transformations
+Needs documentation
  - Parallel Video output
  - Picture post-processing
+Needs documentation
 
 ### Multimedia
 Missing:
@@ -23,7 +34,7 @@ Missing:
 ### Misc
 Missing:
  - Smart Card reader
- - I2S Slave
+ - I2C Slave
  - HW IR decoder support
 
 ## Meson6 / Meson8 / Meson8b
@@ -33,7 +44,12 @@ I'll let martin elaborate on that, but it seems the greatest missing bits are Di
 ## GXBB
 
 ### Audio
-Multiple issues are reported with the Mainline AIU driver.
+Broken:
+Multiple issues are reported with the Mainline AIU driver:
+ - "Machine Gun Noise"
+ - 5-8 second dropouts
+ - unable to play 48KHz audio on GXBB
+ - channels are messed up in both AIU/AXG when playing 5.1+
 
 ### Display
 Missing:
@@ -51,7 +67,11 @@ Broken:
 ## GXL/GXM
 
 ### Audio
-Multiple issues are reported with the Mainline AIU driver.
+Broken:
+Multiple issues are reported with the Mainline AIU driver:
+ - "Machine Gun Noise"
+ - 5-8 second dropouts
+ - channels are messed up in both AIU/AXG when playing 5.1+
 
 ### Display
 Missing:
@@ -76,6 +96,12 @@ Missing:
  - Crypto Accelerator
 
 ## G12A/G12B/SM1
+
+### Audio
+Broken:
+Multiple issues are reported with the Mainline AIU driver:
+ - 5-8 second dropouts
+ - channels are messed up in both AIU/AXG when playing 5.1+
 
 ### Display
 Missing:
