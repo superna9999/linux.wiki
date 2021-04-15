@@ -18,9 +18,12 @@ More complex, would need refactor so support updating the cursor plane manually 
 
  - Second Video plane support
  - HDR Transformations
+
 Needs documentation
+
  - Parallel Video output
  - Picture post-processing
+
 Needs documentation
 
 ### Multimedia
