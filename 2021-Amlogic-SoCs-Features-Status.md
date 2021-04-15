@@ -1,104 +1,103 @@
-# 2021 Amlogic SoCs Features Status
-
-## Families
+# Families
 
 ## All Families
 
- * Display
+### Display
 Missing:
-  - 10/12-bit HDMI Output
-  - HDMI 4:2:0 Output
-  - Cursor Plane support
-  - Second Video plane support
-  - HDR Transformations
-  - Parallel Video output
-  - Picture post-processing
+ - 10/12-bit HDMI Output
+ - HDMI 4:2:0 Output
+ - Cursor Plane support
+ - Second Video plane support
+ - HDR Transformations
+ - Parallel Video output
+ - Picture post-processing
 
- * Multimedia
+### Multimedia
 Missing:
-  - MPEG-4/2/1/JPEG Decoder
-  - H264 Encoder
-  - JPEG Encoder
-  - DVB TS Interface
-  - HDMI Audio via S/PDIF
+ - MPEG-4/2/1/JPEG Decoder
+ - H264 Encoder
+ - JPEG Encoder
+ - DVB TS Interface
+ - HDMI Audio via S/PDIF
 
- * Misc
+### Misc
 Missing:
-  - Smart Card reader
-  - I2S Slave
-  - HW IR decoder support
+ - Smart Card reader
+ - I2S Slave
+ - HW IR decoder support
 
-### Meson6 / Meson8 / Meson8b
+## Meson6 / Meson8 / Meson8b
 
 I'll let martin elaborate on that, but it seems the greatest missing bits are Display, Video Decoder & Encoder support.
 
-### GXBB
+## GXBB
 
- * Audio
+### Audio
 Multiple issues are reported with the Mainline AIU driver.
 
- * Display
+### Display
 Missing:
-  - Secure Video Path
-  - HDCP2
+ - Secure Video Path
+ - HDCP2
 
- * Multimedia
+### Multimedia
 Missing:
-  - HEVC Decoder
-  - GE2D
+ - HEVC Decoder
+ - GE2D
 
 Broken:
-  - H264 Decoder needs some fixup to be stable (Seeking, ...)
+ - H264 Decoder needs some fixup to be stable (Seeking, ...)
 
-### GXL/GXM
+## GXL/GXM
 
- * Audio
+### Audio
 Multiple issues are reported with the Mainline AIU driver.
 
- * Display
+### Display
 Missing:
-  - Secure Video Path
-  - HDCP2
+ - Secure Video Path
+ - HDCP2
 
- * Multimedia
+### Multimedia
 Missing:
-  - HEVC Decoder
-  - GE2D
+ - HEVC Decoder
+ - GE2D
 
 Broken:
-  - VP9 Decoder needs some fixup to be stable (Seeking, ...)
+ - VP9 Decoder needs some fixup to be stable (Seeking, ...)
 
-### AXG
-
- * Display
+## AXG
+### Display
 Missing:
-  - MIPI DSI Controller
+ - MIPI DSI Controller
 
- * Misc
+### Misc
 Missing:
-  - Crypto Accelerator
+ - Crypto Accelerator
 
-### G12A/G12B/SM1
+## G12A/G12B/SM1
 
- * Display
+### Display
 Missing:
-  - Dual display support
-  - MIPI DSI Controller
-  - MIPI DSI PHY (submitted, needs rework)
-  - Support for complex planes blending
-  - Support for complex Picture post-processing
-  - Support for complex OSD and Video HDR transformations
-  - Dynamic HDR
+ - Secure Video Path
+ - HDCP2
+ - Dual display support
+ - MIPI DSI Controller
+ - MIPI DSI PHY (submitted, needs rework)
+ - Support for complex planes blending
+ - Support for complex Picture post-processing
+ - Support for complex OSD and Video HDR transformations
+ - Dynamic HDR
 
-  * Multimedia
+### Multimedia
 Missing:
-  - HEVC Decoder
-  - MIPI CSI Input
-  - MIPI CSI Phys
-  - Camera Image Processor
-  - GE2D
+ - HEVC Decoder
+ - MIPI CSI Input
+ - MIPI CSI Phys
+ - Camera Image Processor
+ - GE2D
 
- * Misc
+### Misc
 Missing:
-  - Crypto Accelerator
-  - NPU (Vivante Core)
+ - Crypto Accelerator
+ - NPU (Vivante Core)
