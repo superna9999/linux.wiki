@@ -61,6 +61,8 @@ Missing:
  - HEVC Decoder
  - GE2D
 
+Driver exists, but must be adapted 
+
 Broken:
  - H264 Decoder needs some fixup to be stable (Seeking, ...)
 
@@ -83,6 +85,8 @@ Missing:
  - HEVC Decoder
  - GE2D
 
+Driver exists, but must be adapted 
+
 Broken:
  - VP9 Decoder needs some fixup to be stable (Seeking, ...)
 
@@ -90,6 +94,8 @@ Broken:
 ### Display
 Missing:
  - MIPI DSI Controller
+
+Code was submitted, but needs some refactor before re-submitted.
 
 ### Misc
 Missing:
@@ -108,12 +114,32 @@ Missing:
  - Secure Video Path
  - HDCP2
  - Dual display support
+
+Needs documentation to understand how the works
+
  - MIPI DSI Controller
- - MIPI DSI PHY (submitted, needs rework)
+
+Code was submitted, but needs some refactor before re-submitted.
+
+ - MIPI DSI PHY
+
+Code was submitted, but needs some refactor before re-submitted.
+
  - Support for complex planes blending
+
+Needs documentation to understand how the works
+
  - Support for complex Picture post-processing
+
+Needs documentation to understand how the works
+
  - Support for complex OSD and Video HDR transformations
+
+Needs documentation to understand how the works
+
  - Dynamic HDR
+
+This is not supported by any framework in the kernel
 
 ### Multimedia
 Missing:
@@ -121,7 +147,12 @@ Missing:
  - MIPI CSI Input
  - MIPI CSI Phys
  - Camera Image Processor
+
+Only for A311D/S922X
+
  - GE2D
+
+Driver exists, but must be adapted 
 
 ### Misc
 Missing:
