@@ -1,4 +1,4 @@
-![](hdmi-amlogic-boot-dongle.jpg)
+![HDMI dongle picture](hdmi-amlogic-boot-dongle.jpg)
 
 Schematics of the modified HDMI Display Emulator dongle :
 [hdmi-amlogic-boot-dongle.pdf](hdmi-amlogic-boot-dongle.pdf)
