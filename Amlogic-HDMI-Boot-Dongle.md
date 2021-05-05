@@ -13,6 +13,8 @@ Note: some emulators uses EEPROMs with not changeable I2C address (A0 to A2 pins
 
 If you fail or don't have the skills, please drop a mail to superna9999[at]gmail.com
 
+I also sells some ready dongles on: https://www.tindie.com/products/superna9999/meson-hdmi-recovery-boot-plug/
+
 ## The Logic
 The amlogic BootROM reads 8bytes at the EEPROM address 0x52, offset 0xf8 (248). If the 8bytes content is `boot@USB` it will force USB boot mode. You should be able force SDCard with `boot@SDC` and eventually `boot@SPI` for SPI.
 
