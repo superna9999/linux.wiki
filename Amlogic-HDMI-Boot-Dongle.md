@@ -3,7 +3,7 @@
 Schematics of the modified HDMI Display Emulator dongle :
 [hdmi-amlogic-boot-dongle.pdf](hdmi-amlogic-boot-dongle.pdf)
 
-The original emulator I bought at : https://s.click.aliexpress.com/e/bnNfDBb6
+The original emulator I bought at : https://www.aliexpress.com/item/4000494867545.html
 I only changed the A1 pin from GND to VCC.
 
 ## The Hack
